@@ -32,7 +32,7 @@ export function Reviews() {
         </div>
 
         <RevealGroup className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {REVIEWS.map((r) => (
+          {REVIEWS.slice(0, 3).map((r) => (
             <RevealItem key={r.name}>
               <figure className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition-shadow duration-300 hover:shadow-[0_24px_50px_-32px_rgba(90,58,42,0.55)]">
                 <Quote className="size-7 text-primary/25" aria-hidden />
